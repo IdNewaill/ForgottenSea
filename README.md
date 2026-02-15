@@ -18,7 +18,7 @@ Si vous n'avez pas le temps, voici une petite vidéo :
 </video>
 
 Si la vidéo ne se lance pas, vous pouvez cliquer ici :
-[Voir vidéo de présentation](./Vidéo_de_présentation.mp4)
+[Voir vidéo de présentation](https://github.com/IdNewaill/ForgottenSea/raw/refs/heads/main/Vid%C3%A9o_de_pr%C3%A9sentation.mp4)
 
 ### Première étape : Installer l'application
 
